@@ -1,0 +1,21 @@
+.windsong-regular {
+  font-family: "WindSong", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 100px;
+}
+
+.windsong-medium {
+  font-family: "WindSong", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+#destacado{
+    background-color: yellow;
+    font-size: 60px;
+}
+.oferta{
+    color: red;
+    font-size: 35px;
+    font-weight: bold;
+}

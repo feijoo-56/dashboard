@@ -1,0 +1,29 @@
+.publicacion {
+    width: 300px;
+    height: 100px;
+    border: 2px;
+    border-color: gray;
+    padding: 15px;
+    background-color: rgb(233, 167, 156);
+    margin: 20px;
+}
+
+.publicacion2 {
+    width: 300px;
+    height: 100px;
+    border: 2px;
+    border-color: gray;
+    padding: 15px;
+    background-color: rgb(188, 212, 143);
+    margin: 20px;
+}
+
+.publicacion3 {
+    width: 300px;
+    height: 100px;
+    border: 2px;
+    border-color: gray;
+    padding: 15px;
+    background-color: lightblue;
+    margin: 20px;
+}

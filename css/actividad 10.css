@@ -1,0 +1,56 @@
+a :link {
+color: rgb(117, 171, 218);
+text-decoration: none;
+}
+
+a :hover {
+color: orange;
+}
+
+a :visited {
+    color: rgb(118, 91, 143);
+}
+
+body {
+    background-color: rgb(63, 63, 122);
+}
+
+.spi {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(255, 143, 143);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.a-spiderman :hover {
+color: rgb(243, 215, 162);
+}
+
+.a-spiderman :visited {
+    color: rgb(150, 134, 165);
+}
+
+.a-spiderman :link{
+    color: rgb(86, 105, 122);
+text-decoration: none;
+}
+
+.ins {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(255, 230, 121);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.opp {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(203, 221, 154);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
